@@ -1,6 +1,7 @@
 export default {
   // Navigation
   nav: {
+    restocking: '補充発注',
     overview: '概要',
     inventory: '在庫',
     orders: '注文',
@@ -103,6 +104,15 @@ export default {
 
   // Orders
   orders: {
+    submittedOrders: {
+      title: '発注済み注文',
+      description: '補充発注タブから発注された注文',
+      empty: '発注済みの補充注文はまだありません。',
+      submittedDate: '発注日',
+      totalCost: '合計金額',
+      leadTime: 'リードタイム',
+      leadTimeDays: '{days}日'
+    },
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
@@ -126,6 +136,35 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算を設定し、需要予測の高い品目を補充します',
+    budget: '利用可能な予算',
+    recommendedItems: '推奨品目',
+    noRecommendations: '現在の予算内に収まる品目はありません。',
+    totalCost: '注文合計',
+    remainingBudget: '残り予算',
+    leadTime: '配達リードタイム',
+    leadTimeDays: '{days}日',
+    itemsSelected: '{count}品目を選択中',
+    placeOrder: '発注する',
+    placing: '発注中...',
+    orderPlaced: '注文 {orderNumber} を発注しました。予定配達日: {date}',
+    viewOrders: '注文で表示',
+    orderFailed: '発注に失敗しました: {message}',
+    table: {
+      include: '対象',
+      sku: 'SKU',
+      item: '品目',
+      trend: '傾向',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
     }
   },
 
@@ -200,6 +239,7 @@ export default {
 
   // Statuses
   status: {
+    submitted: '発注済み',
     delivered: '配達済み',
     shipped: '出荷済み',
     processing: '処理中',

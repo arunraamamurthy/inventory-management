@@ -1,6 +1,7 @@
 export default {
   // Navigation
   nav: {
+    restocking: 'Restocking',
     overview: 'Overview',
     inventory: 'Inventory',
     orders: 'Orders',
@@ -103,6 +104,15 @@ export default {
 
   // Orders
   orders: {
+    submittedOrders: {
+      title: 'Submitted Orders',
+      description: 'Restocking orders placed from the Restocking tab',
+      empty: 'No restocking orders submitted yet.',
+      submittedDate: 'Submitted',
+      totalCost: 'Total Cost',
+      leadTime: 'Lead Time',
+      leadTimeDays: '{days} days'
+    },
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
@@ -126,6 +136,35 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget and restock the items with the highest forecasted demand',
+    budget: 'Available Budget',
+    recommendedItems: 'Recommended Items',
+    noRecommendations: 'No items fit within the current budget.',
+    totalCost: 'Order Total',
+    remainingBudget: 'Remaining Budget',
+    leadTime: 'Delivery Lead Time',
+    leadTimeDays: '{days} days',
+    itemsSelected: '{count} items selected',
+    placeOrder: 'Place Order',
+    placing: 'Placing Order...',
+    orderPlaced: 'Order {orderNumber} placed. Expected delivery: {date}.',
+    viewOrders: 'View in Orders',
+    orderFailed: 'Failed to place order: {message}',
+    table: {
+      include: 'Include',
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
     }
   },
 
@@ -200,6 +239,7 @@ export default {
 
   // Statuses
   status: {
+    submitted: 'Submitted',
     delivered: 'Delivered',
     shipped: 'Shipped',
     processing: 'Processing',
